@@ -1,0 +1,19 @@
+name: GraveViewer
+main: me.graveviewer.GraveViewer
+version: '${project.version}'
+api-version: '1.21'
+description: Historial de tumbas de AxGraves por radio y tiempo
+depend: [AxGraves]
+commands:
+  tumbasradio:
+    description: Muestra las tumbas cercanas en un radio y tiempo
+    usage: /tumbasradio <radio> <tiempo>
+    aliases: [gradio, tumbas]
+    permission: graveviewer.use
+permissions:
+  graveviewer.use:
+    description: Usar /tumbasradio
+    default: op
+  graveviewer.teleport:
+    description: Teletransportarse a una tumba desde el menú (clic derecho)
+    default: op

@@ -34,7 +34,7 @@
             <artifactId>AxGraves</artifactId>
             <version>1.34.0</version>
             <scope>system</scope>
-            <systemPath>${project.basedir}/libs/AxGraves-api.jar</systemPath>
+            <systemPath>${project.basedir}/AxGraves-api.jar</systemPath>
         </dependency>
     </dependencies>
 
